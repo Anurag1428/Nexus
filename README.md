@@ -2,6 +2,8 @@
 
 Chat interface built for the Darwix AI frontend assessment. 
 
+**🔴 Live Demo:** [https://nexuschat-darwix.vercel.app](https://nexuschat-darwix.vercel.app)
+
 ## Setup
 1. `npm install`
 2. `npm run dev`
